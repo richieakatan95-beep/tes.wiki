@@ -1,0 +1,307 @@
+---
+
+# 📋 **ENHANCED TRADING PROTOCOL v2.0** 
+## *Professional Futures Trading System for MGCG26 (Micro Gold)*
+
+**Version:** 2.0 | **Last Updated:** January 3, 2026 | **Account:** $50K Trading Combine  
+**Account Capital:** $2,000 | **Buying Power:** $51,001 | **Daily Profit Cap:** $1,500 (50% of target)
+
+***
+
+## **SECTION 1: CORE WORKFLOW (7 PHASES)**
+
+### **Phase 1: Multi-Timeframe Analysis**
+- **M5 (Entry Timeframe):** Momentum, entry patterns, immediate direction
+- **M15 (Confirmation Timeframe):** Trend validation, medium-term structure
+- **M30 (Macro Timeframe):** Setup patterns, support/resistance, macro bias
+- **Requirement:** All three timeframes must show ALIGNMENT (≥75% minimum, ≥85% preferred, ≥95% ideal)
+
+### **Phase 2: Fundamental Research**
+- Check gold fundamentals (Fed policy, dollar strength, central bank purchases)
+- Verify no major economic events conflicting with technical direction
+- Search for key economic data releases within next 2 hours
+- Confluence Score Impact: ±0.1-0.2 points
+
+### **Phase 3: Chart Pattern Recognition**
+- Identify support/resistance levels
+- Spot reversal patterns (double tops/bottoms, head-and-shoulders)
+- Recognize continuation patterns (flags, wedges, triangles)
+- Measure breakout volume confirmation
+- Confluence Score Impact: ±0.2 points
+
+### **Phase 4: Confluence Scoring** ⭐ **NEW & CENTRAL**
+- **Calculate 7-Point Confluence Score** (see detailed documentation below)
+- **Decision Gate:** ≥85% confidence required to trade (≥6/7 points)
+- **Tier 1 (≥95%):** Trade maximum size (10-20 contracts depending on SL)
+- **Tier 2 (85-94%):** Trade standard size (reduce by 1-2 contracts)
+- **Tier 3 (75-84%):** Trade only if R/R ≥1:3 (reduce by 2-3 contracts)
+- **Tier 4 (<75%):** SKIP TRADE (not worth it)
+
+### **Phase 5: Risk/Reward Assessment**
+- **Minimum Ratio:** 1:2.5 (ALWAYS required)
+- **Target Ratio:** 1:3 to 1:5 (excellent)
+- **Calculation:** Profit Target ÷ Stop Loss Distance
+- **Example:** 20-pip SL, 60-100 pip target = 1:3 to 1:5 ✅
+
+### **Phase 6: Dynamic Position Sizing** ⭐ **NEW**
+- **Fixed Risk:** $100 per trade (maximum)
+- **Variable Contracts:** Determined by stop loss distance
+- **Formula:** Contracts = $100 ÷ (SL pips × $0.10)
+- **See Position Sizing Matrix Below**
+
+### **Phase 7: Trade Execution**
+- **Entry Execution:** Market order at confirmed level
+- **Bracket Setup:** IMMEDIATE (within 30 seconds of entry)
+- **Alert Lines:** Set horizontal lines on all three charts
+- **No Hesitation:** Execute when criteria met
+
+***
+
+## **SECTION 2: ENHANCED FEATURES**
+
+### **ENHANCEMENT 1: MULTI-LEVEL TAKE PROFIT**
+```
+Level 1 (30%): Close 30% of position at TP1
+               ├─ Target: +20-30 pips from entry
+               └─ Probability: Immediate profit confirmation
+
+Level 2 (40%): Close 40% of position at TP2
+               ├─ Target: +40-60 pips from entry
+               └─ Probability: Trend confirmation
+
+Level 3 (30%): Trail with trailing stop from +15 pips
+               ├─ Target: +80-100+ pips from entry
+               └─ Probability: Capture maximum trend move
+```
+
+### **ENHANCEMENT 2: TRAILING STOP ACTIVATION**
+- **Activation:** After +15 pips profit (move stop to breakeven)
+- **Trail Distance:** 10 pips from current price
+- **Adjustment:** Automatic as price moves favorably
+- **Purpose:** Protect Level 3 portion while capturing upside
+
+### **ENHANCEMENT 3: 8-POINT PRE-TRADE CHECKLIST**
+```
+☑ M5 momentum score (0-1)         - Is entry timeframe showing momentum?
+☑ M15 trend confirmed (0-1)       - Is medium-term trend clear?
+☑ M30 setup pattern (0-1)         - Is macro setup established?
+☑ Fundamentals aligned (0-1)      - Do fundamentals support direction?
+☑ Confluence score ≥85% (6/7)    - Total alignment score?
+☑ Risk/Reward ≥1:2.5 (0-1)       - Is profit worth the risk?
+☑ Stop Loss 15-25 pips set (0-1) - Is SL appropriate for volatility?
+☑ Take Profit 3-levels (0-1)     - Are TP levels calculated?
+```
+
+***
+
+## **SECTION 3: CONFLUENCE SCORING SYSTEM** ⭐ **DETAILED DOCUMENTATION BELOW**
+
+### **7-Point Confluence Scale (See Dedicated Confluence Doc)**
+
+| **Score** | **Confidence** | **Action** | **Position Size** |
+|-----------|---|---|---|
+| **6.5-7.0** | 93-100% | Execute Maximum | 10-20 contracts |
+| **6.0-6.4** | 85-92% | Execute Standard | 7-10 contracts |
+| **5.0-5.9** | 71-84% | Execute with Caution | 5-7 contracts |
+| **4.0-4.9** | 57-70% | Consider Skipping | 2-4 contracts |
+| **<4.0** | <57% | SKIP TRADE | 0 (wait) |
+
+***
+
+## **SECTION 4: POSITION SIZING (DYNAMIC)** ⭐ **NEW SYSTEM**
+
+### **Your Risk Parameters:**
+- **Maximum Risk per Trade:** $100
+- **Capital at Risk:** $2,000 (your rule)
+- **Buying Power:** $51,001 (bonus, use carefully)
+- **Minimum Contract Value:** 1 contract = $0.10 per pip
+
+### **Dynamic Sizing Formula:**
+```
+Contracts = $100 ÷ (Stop Loss Pips × $0.10)
+```
+
+### **Position Sizing by Stop Loss Distance:**
+
+| **Stop Loss** | **Contracts** | **Risk** | **Setup Type** | **When to Use** |
+|---|---|---|---|---|
+| **5 pips** | 20 | $100 | Super tight | Very clean breakout |
+| **6 pips** | 16-17 | $96-102 | Tight | Clear entry point |
+| **8 pips** | 12 | $96 | Tight | Good momentum setup |
+| **10 pips** | 10 | $100 | Normal | Standard momentum |
+| **12 pips** | 8 | $96 | Normal | Good trend setup |
+| **15 pips** | 6-7 | $90-105 | Moderate | Medium volatility |
+| **20 pips** | 5 | $100 | Moderate | Established trend |
+| **25 pips** | 4 | $100 | Wide | Low confidence |
+| **30 pips** | 3 | $90 | Wide | Very wide stop |
+
+### **Confluence Adjustment Multiplier:**
+```
+95%+ Confluence: Use FULL contracts from table
+85-94% Confluence: Multiply by 0.85 (reduce by 1-2 contracts)
+75-84% Confluence: Multiply by 0.75 (reduce by 2-3 contracts)
+<75% Confluence: SKIP TRADE (don't trade)
+
+Example: 20-pip SL at 85% confluence
+├─ Base: 5 contracts × 0.85 = 4.25 → Use 4 contracts
+├─ Risk: 4 × $0.10 × 20 = $80 ✅
+└─ Confidence is lower, so reduce size
+```
+
+***
+
+## **SECTION 5: REPEATABLE WORKFLOW**
+
+### **Step-by-Step Trade Process:**
+
+```
+1. SCAN MGCG26 MULTI-TIMEFRAME CHARTS
+   ├─ Look for: Support/resistance, breakout setups, reversal patterns
+   └─ Timeframes: M5, M15, M30 must show potential alignment
+
+2. IDENTIFY POTENTIAL ENTRY ZONE
+   ├─ Find: Key support or resistance level
+   ├─ Measure: Distance to natural stop loss level (in pips)
+   └─ Check: Is confluence building? (M5 + M15 + M30 alignment?)
+
+3. MEASURE CONFLUENCE FACTORS (7 points)
+   ├─ M5 Momentum (0-1): Scoring guideline? See Confluence Doc
+   ├─ M15 Trend (0-1): Is trend clear and established?
+   ├─ M30 Setup (0-1): Is pattern recognized?
+   ├─ Fundamentals (0-1): Do they support direction?
+   ├─ Chart Pattern (0-1): Is pattern text-book?
+   ├─ Risk/Reward (0-1): Is R/R adequate? (≥1:2.5)
+   └─ Market Alignment (0-1): Do all factors point same direction?
+   
+   SUBTOTAL: Add all 7 scores
+
+4. CONFLUENCE SCORE DECISION
+   ├─ If ≥6/7 (≥85%): PROCEED TO EXECUTION
+   ├─ If 5.0-5.9: Only proceed if R/R ≥1:3
+   ├─ If <5.0: SKIP TO NEXT PAIR (wait for better setup)
+   └─ Document your score in trading journal
+
+5. CALCULATE POSITION SIZE
+   ├─ Measure exact stop loss in pips
+   ├─ Use Dynamic Sizing Formula: $100 ÷ (SL pips × $0.10)
+   ├─ Apply Confluence Adjustment (if <95%)
+   └─ Verify risk ≈ $100 (within $80-120 acceptable range)
+
+6. EXECUTE ENTRY
+   ├─ Place BUY or SELL market order for calculated contracts
+   ├─ Wait 30 seconds for order confirmation
+   └─ Note entry price and time in journal
+
+7. SET UP BRACKETS IMMEDIATELY
+   ├─ Stop Loss: At your measured level (automatic)
+   ├─ Profit Target 1: TP pips × 0.3 (close 30%)
+   ├─ Profit Target 2: TP pips × 0.6 (close 40%)
+   ├─ Profit Target 3: Trail from +15 pips (close 30%)
+   └─ Draw horizontal lines on M5, M15, M30 charts
+
+8. MONITOR POSITION
+   ├─ Watch M5 for immediate price action
+   ├─ Check M15 for trend confirmation
+   ├─ Track M30 for macro support
+   ├─ Monitor for TP1 level approach
+   └─ Set alerts if platform supports
+
+9. MANAGE PROFITS
+   ├─ Close 30% at TP1 (lock in quick win)
+   ├─ Close 40% at TP2 (scale out of position)
+   ├─ Trail final 30% with 10-pip stop (maximize profit)
+   └─ Document exit prices and P&L
+
+10. STOP TRADING AT 50% DAILY TARGET
+    ├─ If daily profit reaches $1,500 (50% of $3,000)
+    ├─ STOP TRADING for rest of day
+    ├─ Wait for next trading day
+    └─ Compounds capital for next day's trades
+```
+
+***
+
+## **SECTION 6: DECISION GATE**
+
+```
+PRE-EXECUTION CHECKLIST:
+
+☑ Confluence Score ≥6/7 (≥85%)?
+  └─ YES: Proceed | NO: SKIP TRADE
+
+☑ Risk/Reward ≥1:2.5?
+  └─ YES: Proceed | NO: SKIP TRADE
+
+☑ Stop Loss defined and reasonable?
+  └─ YES: Proceed | NO: SKIP TRADE
+
+☑ No conflicting economic events next 2 hours?
+  └─ YES: Proceed | NO: SKIP TRADE
+
+☑ All three timeframes aligned?
+  └─ YES: Proceed | NO: SKIP TRADE
+
+✅ ALL CHECKS PASSED = EXECUTE TRADE
+❌ ANY CHECK FAILED = SKIP TO NEXT SETUP
+```
+
+***
+
+## **SECTION 7: EXECUTION PARAMETERS**
+
+```
+Position Size:        Dynamic ($100 max risk per trade)
+Stop Loss:            15-25 pips (set immediately)
+Take Profit 1:        TP distance × 0.3 (close 30%)
+Take Profit 2:        TP distance × 0.6 (close 40%)
+Take Profit 3:        TP distance × 1.0+ (trail for max)
+Entry Timeframe:      Market order at confirmed level
+Account Risk:         Max $100 per trade (2% max weekly)
+Daily Profit Cap:     $1,500 (50% of $3,000 goal)
+Weekly Profit Cap:    $3,000 (full goal)
+Account Preservation: $2,000 minimum capital buffer
+
+CRITICAL RULES:
+- NEVER override confluence score <85%
+- NEVER trade without defined stop loss
+- NEVER trade without calculated position size
+- NEVER exceed $100 risk per trade
+- NEVER trade beyond 50% daily profit target
+```
+
+***
+
+# 📚 **CONFLUENCE SCORING DOCUMENTATION**
+## *Detailed 7-Point Scoring System*
+
+**Purpose:** Quantify trade setup quality on standardized 0-7 scale
+
+***
+
+## **SCORING MATRIX - 7 CONFLUENCE FACTORS**
+
+### **FACTOR 1: M5 MOMENTUM (0-1 points)**
+
+**What to Assess:** Is the 5-minute timeframe showing clear momentum in your intended direction?
+
+| **Score** | **M5 Momentum Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Higher highs, higher lows, strong closing candles, bullish volume | Green candles closing near highs, wicks downward, clear breakout |
+| **0.9** | ✅ Higher highs/lows with some wick rejection, good momentum | One red candle but overall bullish, clear direction |
+| **0.8** | ✅ Clear direction but less aggressive, sideways within trend | Moving up but with indecision candles, moderate momentum |
+| **0.7** | ⚠️ Direction clear but weak momentum, mixed signals | Mostly up but volume declining, hesitation visible |
+| **0.5** | ⚠️ Neutral/ambiguous, no clear direction, conflicting signals | Trading sideways with equal wick rejection both directions |
+| **0.3** | ❌ Direction opposite to intended trade, weak opposing momentum | Lower highs/lows forming, bearish candles |
+| **0.0** | ❌ Strong opposite momentum, clearly trending opposite direction | Strong downtrend with high volume, clear rejection |
+
+**How to Score:**
+- Look at the last 3-5 M5 candles
+- Are they moving in your intended direction?
+- Is volume supporting the move?
+- Are there rejection wicks?
+- Assign score 0.0-1.0 based on table above
+
+**Examples:**
+```
+✅ Score 1.0: You see 4 bullish candles in a row, all closing near highs, 
+             each making higher high
