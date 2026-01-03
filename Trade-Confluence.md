@@ -304,8 +304,19 @@ CRITICAL RULES:
 **Examples:**
 ```
 ✅ Score 1.0: You see 4 bullish candles in a row, all closing near highs, 
-             each making higher high
+             each making higher high```
 
+Perfect! I can see your GitHub Wiki. Now let me provide you with the complete 6 Confluence Factors in a ready-to-copy format. Here's the documentation for all 6 remaining factors:
+
+***
+
+# **6 CONFLUENCE SCORING FACTORS (Complete Documentation)**
+
+Copy and paste these directly into your GitHub Wiki, right after your existing "FACTOR 1: M5 MOMENTUM":
+
+***
+
+```markdown
 ### **FACTOR 2: M15 TREND (0-1 points)**
 
 **What to Assess:** Is the 15-minute timeframe showing a clear, established trend in your intended direction?
@@ -328,17 +339,16 @@ CRITICAL RULES:
 - Assign score 0.0-1.0 based on trend clarity
 
 **Examples:**
-✅ Score 1.0: You see 12 candles making higher highs, each pullback holds
-at a higher low. Trend is crystal clear.
+```
+✅ Score 1.0: You see 12 candles making higher highs, each pullback holds 
+             at a higher low. Trend is crystal clear.
 
 ⚠️ Score 0.7: Price is making some higher highs but with big pullbacks.
-Direction is there but not strongly confirmed.
+             Direction is there but not strongly confirmed.
 
 ❌ Score 0.0: You see lower highs and lower lows. Clear downtrend.
-Wrong direction for intended trade.
-
-
----
+             Wrong direction for intended trade.
+```
 
 ### **FACTOR 3: M30 SETUP (0-1 points)**
 
@@ -364,17 +374,16 @@ Wrong direction for intended trade.
 - Assign score based on pattern clarity
 
 **Examples:**
-✅ Score 1.0: You identify a symmetrical triangle that's been forming
-for 30 candles. Price breaks upward with volume. Perfect!
+```
+✅ Score 1.0: You identify a symmetrical triangle that's been forming 
+             for 30 candles. Price breaks upward with volume. Perfect!
 
-⚠️ Score 0.5: Price action looks random, you can't identify a clear
-pattern or setup structure.
+⚠️ Score 0.5: Price action looks random, you can't identify a clear 
+             pattern or setup structure.
 
-❌ Score 0.0: A clear head-and-shoulders pattern is forming downward
-(if you want to trade long, this is wrong).
-
-
----
+❌ Score 0.0: A clear head-and-shoulders pattern is forming downward 
+             (if you want to trade long, this is wrong).
+```
 
 ### **FACTOR 4: FUNDAMENTALS (0-1 points)**
 
@@ -402,17 +411,16 @@ pattern or setup structure.
 - Assign score based on support strength
 
 **Examples:**
+```
 ✅ Score 1.0: Fed is dovish, dollar is weak, central banks buying gold,
-no economic news for 2 hours. Perfect fundamentals!
+             no economic news for 2 hours. Perfect fundamentals!
 
 ⚠️ Score 0.5: Fundamentals are mixed, some supporting gold but also
-some headwinds. Neutral.
+             some headwinds. Neutral.
 
 ❌ Score 0.0: Fed just signaled hawkish stance, dollar index rallying,
-major economic data coming in 30 min. Bad fundamentals!
-
-
----
+             major economic data coming in 30 min. Bad fundamentals!
+```
 
 ### **FACTOR 5: CHART PATTERN (0-1 points)**
 
@@ -438,17 +446,16 @@ major economic data coming in 30 min. Bad fundamentals!
 - Score lower if there are **multiple conflicting patterns**
 
 **Examples:**
-✅ Score 1.0: Classic support bounce pattern. Price tested support,
-rejected downward with volume, now bouncing up. Textbook!
+```
+✅ Score 1.0: Classic support bounce pattern. Price tested support, 
+             rejected downward with volume, now bouncing up. Textbook!
 
 ⚠️ Score 0.5: Could be a breakout OR a reversal. Pattern is ambiguous.
-Not clear which direction it will go.
+             Not clear which direction it will go.
 
-❌ Score 0.0: No clear pattern. Price just went up randomly.
-This looks like random entry.
-
-
----
+❌ Score 0.0: No clear pattern. Price just went up randomly. 
+             This looks like random entry.
+```
 
 ### **FACTOR 6: RISK/REWARD (0-1 points)**
 
@@ -472,22 +479,25 @@ This looks like random entry.
 - Score based on how good the ratio is
 
 **Formula:**
+```
 Risk/Reward Ratio = Profit Target Pips ÷ Stop Loss Pips
 
 Example:
 SL = 20 pips below entry
 Target = 80 pips above entry
 R/R = 80 ÷ 20 = 1:4 ✅ (Score 0.9)
-
+```
 
 **Examples:**
+```
 ✅ Score 1.0: 20-pip SL, 150-pip target = 1:7.5 ratio. Exceptional!
+
 ✅ Score 0.8: 20-pip SL, 60-pip target = 1:3 ratio. Very good.
+
 ⚠️ Score 0.5: 20-pip SL, 40-pip target = 1:2 ratio. Below minimum 1:2.5
+
 ❌ Score 0.0: 20-pip SL, 15-pip target = 1:0.75 ratio. SKIP THIS!
-
-
----
+```
 
 ### **FACTOR 7: MARKET ALIGNMENT (0-1 points)**
 
@@ -513,6 +523,7 @@ R/R = 80 ÷ 20 = 1:4 ✅ (Score 0.9)
 - If most are opposing: Score 0.0
 
 **Example Calculation:**
+```
 Your scores:
 ├─ M5 Momentum: 0.8 ✅
 ├─ M15 Trend: 0.85 ✅
@@ -534,16 +545,17 @@ Another example:
 
 Count: 3 out of 6 factors are strong
 Result: Mixed alignment = FACTOR 7 SCORE = 0.4-0.5 (Consider skipping)
-
+```
 
 **Examples:**
+```
 ✅ Score 1.0: ALL factors perfectly aligned (M5 up, M15 up, M30 up,
-fundamentals bullish, pattern bullish, R/R excellent)
-EXECUTE WITH CONFIDENCE!
+             fundamentals bullish, pattern bullish, R/R excellent)
+             EXECUTE WITH CONFIDENCE!
 
 ⚠️ Score 0.5: Mixed signals - some factors support, some oppose.
-Risk/Reward is good but pattern is ambiguous.
-SKIP and wait for better alignment.
+             Risk/Reward is good but pattern is ambiguous.
+             SKIP and wait for better alignment.
 
 ❌ Score 0.0: All factors disagree with your intended trade.
-M5 down, M15
+             M5 down, M15```
