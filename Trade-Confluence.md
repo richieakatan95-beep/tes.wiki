@@ -305,3 +305,245 @@ CRITICAL RULES:
 ```
 ✅ Score 1.0: You see 4 bullish candles in a row, all closing near highs, 
              each making higher high
+
+### **FACTOR 2: M15 TREND (0-1 points)**
+
+**What to Assess:** Is the 15-minute timeframe showing a clear, established trend in your intended direction?
+
+| **Score** | **M15 Trend Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Clear uptrend, higher highs/lows established for 10+ candles, strong structure | Price consistently making new highs, support levels holding, clear direction |
+| **0.9** | ✅ Strong uptrend with minor pullbacks, overall bias clearly up | Two pullbacks but each held at higher low, momentum maintained |
+| **0.8** | ✅ Uptrend established but with indecision, pullbacks present | Uptrend clear but some rejection candles, direction obvious |
+| **0.7** | ⚠️ Trend forming but not yet confirmed, mixed signals present | Starting higher highs but not fully established yet |
+| **0.5** | ⚠️ Neutral/sideways, no clear trend direction, conflicting structure | Trading in range, no consistent higher highs or lows |
+| **0.3** | ❌ Downtrend forming, lower highs/lows visible | Trend reversing, structure breaking down |
+| **0.0** | ❌ Strong downtrend established, clearly trending opposite direction | Consistent lower highs/lows, bearish structure confirmed |
+
+**How to Score:**
+- Look at the **last 10-15 M15 candles**
+- Identify the **higher highs and higher lows** (or lower in bearish case)
+- Is there a **clear support/resistance structure**?
+- Are **pullbacks holding** at key levels?
+- Assign score 0.0-1.0 based on trend clarity
+
+**Examples:**
+✅ Score 1.0: You see 12 candles making higher highs, each pullback holds
+at a higher low. Trend is crystal clear.
+
+⚠️ Score 0.7: Price is making some higher highs but with big pullbacks.
+Direction is there but not strongly confirmed.
+
+❌ Score 0.0: You see lower highs and lower lows. Clear downtrend.
+Wrong direction for intended trade.
+
+
+---
+
+### **FACTOR 3: M30 SETUP (0-1 points)**
+
+**What to Assess:** Is a recognizable chart pattern forming on the 30-minute timeframe? Is the macro setup established?
+
+| **Score** | **M30 Setup Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Text-book chart pattern identified (breakout, reversal, continuation), volume confirms | Symmetrical triangle breaking, double bottom bouncing, clear pattern |
+| **0.9** | ✅ Clear pattern setup, minor variations, strong setup signal | Almost text-book pattern, very recognizable |
+| **0.8** | ✅ Pattern present but with some complexity, setup is logical | Pattern there but with noise, still tradeable |
+| **0.7** | ⚠️ Possible setup forming but not yet fully confirmed | Beginning of a pattern, potential setup |
+| **0.5** | ⚠️ No clear pattern, random price action, ambiguous setup | Price looks random, no identifiable pattern |
+| **0.3** | ❌ Pattern forming in opposite direction, counter-setup | Pattern setting up for opposite trade |
+| **0.0** | ❌ Clear opposing pattern, strong setup against your intended trade | Strong bearish pattern forming (if you want to go long) |
+
+**How to Score:**
+- Look for **recognizable patterns**: 
+  - Breakouts (triangle, wedge, flag)
+  - Reversals (double top/bottom, head-and-shoulders)
+  - Continuations (pennants, consolidation breakouts)
+- Check **support/resistance structure** on the 30-min timeframe
+- Look for **volume confirmation** at key breakout points
+- Assign score based on pattern clarity
+
+**Examples:**
+✅ Score 1.0: You identify a symmetrical triangle that's been forming
+for 30 candles. Price breaks upward with volume. Perfect!
+
+⚠️ Score 0.5: Price action looks random, you can't identify a clear
+pattern or setup structure.
+
+❌ Score 0.0: A clear head-and-shoulders pattern is forming downward
+(if you want to trade long, this is wrong).
+
+
+---
+
+### **FACTOR 4: FUNDAMENTALS (0-1 points)**
+
+**What to Assess:** Do fundamental factors support your intended trade direction for the next 2 hours?
+
+| **Score** | **Fundamental Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Strong fundamental tailwind, multiple factors aligned, no economic news next 2 hrs | Fed dovish, dollar weak, central banks buying = Gold bullish |
+| **0.9** | ✅ Clear fundamental support, minor headwinds possible | Positive gold news + Fed neutral, no major events expected |
+| **0.8** | ✅ Fundamentals support direction, some uncertainty present | Gold bullish story but one risk event coming |
+| **0.7** | ⚠️ Fundamentals neutral with slight support, not a major driver | Fundamentals don't oppose, but not strong support |
+| **0.5** | ⚠️ Fundamentals neutral, no clear support or headwind | Mixed economic data, no clear direction |
+| **0.3** | ❌ Fundamentals slightly oppose direction, some headwind | Economic data weak when you want bullish trade |
+| **0.0** | ❌ Strong fundamental headwind, major news contradicts direction | Fed hawkish, dollar strong = Gold bearish (if you want to buy) |
+
+**How to Score:**
+- Check **Fed policy** (hawkish = bearish gold, dovish = bullish gold)
+- Check **dollar strength** (strong dollar = weak gold, weak dollar = strong gold)
+- Check **gold central bank demand** (bullish gold)
+- Check **upcoming economic events** next 2 hours:
+  - Major economic data release?
+  - Fed speaker?
+  - Geopolitical news expected?
+- If no major event, score higher
+- Assign score based on support strength
+
+**Examples:**
+✅ Score 1.0: Fed is dovish, dollar is weak, central banks buying gold,
+no economic news for 2 hours. Perfect fundamentals!
+
+⚠️ Score 0.5: Fundamentals are mixed, some supporting gold but also
+some headwinds. Neutral.
+
+❌ Score 0.0: Fed just signaled hawkish stance, dollar index rallying,
+major economic data coming in 30 min. Bad fundamentals!
+
+
+---
+
+### **FACTOR 5: CHART PATTERN (0-1 points)**
+
+**What to Assess:** How recognizable and text-book is the price pattern at your entry point?
+
+| **Score** | **Chart Pattern Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Perfect text-book pattern, all elements present, pristine setup | Breakout from symmetrical triangle with volume spike, classic |
+| **0.9** | ✅ Nearly perfect pattern, minor variations acceptable | Breakout pattern with 95% classic characteristics |
+| **0.8** | ✅ Good pattern, recognizable, acceptable variations | Identifiable breakout with some noise, still clear |
+| **0.7** | ⚠️ Pattern present but with some deviations, acceptable but less ideal | Pattern there but not text-book, workable |
+| **0.5** | ⚠️ Unclear pattern, multiple interpretations possible | Could be interpreted as multiple patterns |
+| **0.3** | ❌ Pattern broken or forming opposite setup | Pattern was there but now breaking down |
+| **0.0** | ❌ No recognizable pattern, random price action at entry | No clear pattern, looks like random entry |
+
+**How to Score:**
+- Identify the **pattern type**: breakout, reversal, continuation, support test
+- Check **if all elements are present**:
+  - For breakout: consolidation period + volume confirmation + break
+  - For reversal: higher highs then rejection, or lower lows then bounce
+  - For continuation: pullback to support, then breakout
+- Score higher if pattern is **clean and obvious**
+- Score lower if there are **multiple conflicting patterns**
+
+**Examples:**
+✅ Score 1.0: Classic support bounce pattern. Price tested support,
+rejected downward with volume, now bouncing up. Textbook!
+
+⚠️ Score 0.5: Could be a breakout OR a reversal. Pattern is ambiguous.
+Not clear which direction it will go.
+
+❌ Score 0.0: No clear pattern. Price just went up randomly.
+This looks like random entry.
+
+
+---
+
+### **FACTOR 6: RISK/REWARD (0-1 points)**
+
+**What to Assess:** Is the risk/reward ratio acceptable for this trade? (Minimum 1:2.5)
+
+| **Score** | **Risk/Reward Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Exceptional R/R ratio, 1:5 or better, highly favorable | 20-pip SL, 100+ pip target = 1:5 ratio |
+| **0.9** | ✅ Very good R/R ratio, 1:4 to 1:5, excellent profit potential | 20-pip SL, 80-100 pip target = 1:4 to 1:5 |
+| **0.8** | ✅ Good R/R ratio, 1:3 to 1:4, acceptable reward | 20-pip SL, 60-80 pip target = 1:3 to 1:4 |
+| **0.7** | ✅ Acceptable R/R ratio, 1:2.5 to 1:3, meets minimum | 20-pip SL, 50-60 pip target = 1:2.5 to 1:3 |
+| **0.5** | ⚠️ Marginal R/R ratio, close to 1:2.5, risky but possible | 20-pip SL, 45-50 pip target = 1:2.25 to 1:2.5 |
+| **0.3** | ❌ Poor R/R ratio, below 1:2.5, should skip | 20-pip SL, 35-40 pip target = 1:1.75 to 1:2 |
+| **0.0** | ❌ Terrible R/R ratio, reward smaller than risk (1:1 or worse) | 20-pip SL, 15-20 pip target = 1:1 or worse |
+
+**How to Score:**
+- **Measure Stop Loss distance** (in pips)
+- **Identify Profit Target** (in pips)
+- **Calculate R/R Ratio:** Target Pips ÷ SL Pips
+- Compare to minimum requirement (1:2.5)
+- Score based on how good the ratio is
+
+**Formula:**
+Risk/Reward Ratio = Profit Target Pips ÷ Stop Loss Pips
+
+Example:
+SL = 20 pips below entry
+Target = 80 pips above entry
+R/R = 80 ÷ 20 = 1:4 ✅ (Score 0.9)
+
+
+**Examples:**
+✅ Score 1.0: 20-pip SL, 150-pip target = 1:7.5 ratio. Exceptional!
+✅ Score 0.8: 20-pip SL, 60-pip target = 1:3 ratio. Very good.
+⚠️ Score 0.5: 20-pip SL, 40-pip target = 1:2 ratio. Below minimum 1:2.5
+❌ Score 0.0: 20-pip SL, 15-pip target = 1:0.75 ratio. SKIP THIS!
+
+
+---
+
+### **FACTOR 7: MARKET ALIGNMENT (0-1 points)**
+
+**What to Assess:** Are ALL factors (M5, M15, M30, Fundamentals, Pattern, R/R) pointing in the SAME direction?
+
+| **Score** | **Market Alignment Characteristics** | **Examples** |
+|-----------|---|---|
+| **1.0** | ✅ Perfect alignment, ALL 6 factors point same direction | M5 up, M15 up, M30 up, fundamentals bullish, pattern bullish, R/R excellent |
+| **0.9** | ✅ Strong alignment, 5.5 out of 6 factors aligned | One minor factor slightly misaligned, rest agree |
+| **0.8** | ✅ Good alignment, 5 out of 6 factors aligned | One factor neutral/ambiguous, rest clear |
+| **0.7** | ⚠️ Acceptable alignment, 4.5 out of 6 factors aligned | One factor clearly misaligned, but most agree |
+| **0.5** | ⚠️ Mixed alignment, 4 out of 6 factors aligned | Several conflicting signals, 50/50 vote |
+| **0.3** | ❌ Poor alignment, 3 out of 6 factors aligned | Majority of factors disagree with trade direction |
+| **0.0** | ❌ Contradictory alignment, most factors oppose your trade | Almost all factors point opposite direction |
+
+**How to Score:**
+- Review your **6 factor scores** from above
+- Count how many are **≥0.7 (good/strong signals)**
+- Count how many are **<0.5 (weak/contradictory signals)**
+- If 5+ factors are strong: Score 0.8-1.0
+- If 4 factors are strong: Score 0.7
+- If 3 or fewer are strong: Score 0.3-0.5
+- If most are opposing: Score 0.0
+
+**Example Calculation:**
+Your scores:
+├─ M5 Momentum: 0.8 ✅
+├─ M15 Trend: 0.85 ✅
+├─ M30 Setup: 0.9 ✅
+├─ Fundamentals: 0.8 ✅
+├─ Chart Pattern: 0.85 ✅
+└─ Risk/Reward: 0.9 ✅
+
+Count: 6 out of 6 factors are ≥0.7
+Result: Perfect alignment = FACTOR 7 SCORE = 1.0 ✅
+
+Another example:
+├─ M5 Momentum: 0.7 ✅
+├─ M15 Trend: 0.8 ✅
+├─ M30 Setup: 0.6 ⚠️
+├─ Fundamentals: 0.5 ⚠️
+├─ Chart Pattern: 0.4 ❌
+└─ Risk/Reward: 0.9 ✅
+
+Count: 3 out of 6 factors are strong
+Result: Mixed alignment = FACTOR 7 SCORE = 0.4-0.5 (Consider skipping)
+
+
+**Examples:**
+✅ Score 1.0: ALL factors perfectly aligned (M5 up, M15 up, M30 up,
+fundamentals bullish, pattern bullish, R/R excellent)
+EXECUTE WITH CONFIDENCE!
+
+⚠️ Score 0.5: Mixed signals - some factors support, some oppose.
+Risk/Reward is good but pattern is ambiguous.
+SKIP and wait for better alignment.
+
+❌ Score 0.0: All factors disagree with your intended trade.
+M5 down, M15
