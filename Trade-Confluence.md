@@ -22,12 +22,21 @@
 - Search for key economic data releases within next 2 hours
 - Confluence Score Impact: ±0.1-0.2 points
 
-### **Phase 3: Chart Pattern Recognition**
-- Identify support/resistance levels
-- Spot reversal patterns (double tops/bottoms, head-and-shoulders)
-- Recognize continuation patterns (flags, wedges, triangles)
-- Measure breakout volume confirmation
-- Confluence Score Impact: ±0.2 points
+### Phase 3: Chart Pattern Recognition
+
+- Identify support/resistance levels  
+- Spot reversal patterns (double tops/bottoms, head-and-shoulders)  
+- Recognize continuation patterns (flags, wedges, triangles)  
+- Measure breakout volume confirmation  
+- **Incorporate Smart Money Concepts (SMC):**
+  - Mark valid bullish/bearish Order Blocks (OB) on M15–M30 that align with the higher‑timeframe bias  
+  - Identify Fair Value Gaps (FVG) on M5–M15 and note whether price is:
+    - Returning to fill a prior imbalance in your direction, or  
+    - Leaving a fresh FVG as price expands away from your planned entry zone  
+  - Give more weight to OB/FVG zones that:
+    - Coincide with key support/resistance or previous swing highs/lows  
+    - Align with the dominant trend and fundamentals  
+- Confluence Score Impact: ±0.3 points (when OB/FVG are clean and aligned)
 
 ### **Phase 4: Confluence Scoring** ⭐ **NEW & CENTRAL**
 - **Calculate 7-Point Confluence Score** (see detailed documentation below)
@@ -426,35 +435,29 @@ CRITICAL RULES:
 ❌ Score 0.0: Fed just signaled hawkish stance, dollar index rallying, major economic data coming in 30 min. Bad fundamentals!
 
 
-### **FACTOR 5: CHART PATTERN (0-1 points)**
+### FACTOR 5: CHART PATTERN & SMC (OB/FVG) (0–1 points)
 
-**What to Assess:** How recognizable and text-book is the price pattern at your entry point?
+**What to Assess:**  
+Is there a clean, recognizable price pattern at your entry **and** do OB/FVG Smart Money levels support the idea?
 
-| **Score** | **Chart Pattern Characteristics** | **Examples** |
-|-----------|---|---|
-| **1.0** | ✅ Perfect text-book pattern, all elements present, pristine setup | Breakout from symmetrical triangle with volume spike, classic |
-| **0.9** | ✅ Nearly perfect pattern, minor variations acceptable | Breakout pattern with 95% classic characteristics |
-| **0.8** | ✅ Good pattern, recognizable, acceptable variations | Identifiable breakout with some noise, still clear |
-| **0.7** | ⚠️ Pattern present but with some deviations, acceptable but less ideal | Pattern there but not text-book, workable |
-| **0.5** | ⚠️ Unclear pattern, multiple interpretations possible | Could be interpreted as multiple patterns |
-| **0.3** | ❌ Pattern broken or forming opposite setup | Pattern was there but now breaking down |
-| **0.0** | ❌ No recognizable pattern, random price action at entry | No clear pattern, looks like random entry |
+| Score | Characteristics | Examples |
+|-------|-----------------|----------|
+| **1.0** | Text‑book pattern **plus** clean OB/FVG in your favor and aligned with M15/M30 trend | Bullish order block at M30 support, M5 bullish FVG below price, breakout pattern long |
+| **0.9** | Very clear pattern with strong OB **or** FVG confluence | Flag breakout long from a bullish OB, or short from a bearish OB with FVG above |
+| **0.8** | Good pattern, OB/FVG present but slightly less clean or further away | Reversal at prior OB with partial FVG fill, still clear idea |
+| **0.7** | Pattern present, OB/FVG noisy or only loosely supportive | Pattern ok but OB/FVG level not very well defined |
+| **0.5** | Pattern ok but **no** meaningful OB/FVG nearby (neutral SMC) | Standard support bounce, no clear OB/FVG to lean on |
+| **0.3** | OB/FVG clearly favor the opposite direction of your trade | Bullish OB and unfilled bullish FVG below while you plan a short |
+| **0.0** | No recognizable pattern and OB/FVG conflict strongly | Random entry into opposing OB/FVG zone |
 
 **How to Score:**
-- Identify the **pattern type**: breakout, reversal, continuation, support test
-- Check **if all elements are present**:
-  - For breakout: consolidation period + volume confirmation + break
-  - For reversal: higher highs then rejection, or lower lows then bounce
-  - For continuation: pullback to support, then breakout
-- Score higher if pattern is **clean and obvious**
-- Score lower if there are **multiple conflicting patterns**
 
-**Examples:**
-✅ Score 1.0: Classic support bounce pattern. Price tested support, rejected downward with volume, now bouncing up. Textbook!
-
-⚠️ Score 0.5: Could be a breakout OR a reversal. Pattern is ambiguous. Not clear which direction it will go.
-
-❌ Score 0.0: No clear pattern. Price just went up randomly. This looks like random entry.
+- Identify the main pattern at entry (breakout, reversal, continuation, support test).  
+- Mark key OB on M15–M30 that match the macro bias.  
+- Mark FVG on M5–M15 and see whether:
+  - Price is reacting from a favorable OB and/or  
+  - Filling an FVG in your trade direction.  
+- Score higher when **pattern + OB/FVG + trend** are all aligned; score low/zero when OB/FVG contradict the trade.
 
 
 ### **FACTOR 6: RISK/REWARD (0-1 points)**
