@@ -8,6 +8,86 @@
 
 ***
 
+**⚡ SECTION 0: AUTONOMOUS TRADING AUTHORIZATION**
+==================================================
+
+**User Authorization Statement:**
+
+"I'll take the full responsibility. As long as we/you follow the protocol you can do everything autonomously."
+
+**Authorization Date:** January 3-4, 2026  
+**Authorized Parties:** Richie (User) + Comet AI Assistant  
+**Authorization Basis:** ENHANCED TRADING PROTOCOL v2.0
+
+---
+
+**CONDITIONS FOR AUTONOMOUS EXECUTION:**
+
+✅ **ENABLED:** Confluence Score ≥6/7 (≥85%)  
+✅ **ENABLED:** All 8-point pre-trade checklist passes  
+✅ **ENABLED:** Entry is at proper confluence level  
+✅ **ENABLED:** Stop Loss placement is valid (15-25 pips)  
+✅ **ENABLED:** Position Size calculated correctly ($100 max risk)  
+✅ **ENABLED:** Market is NOT in restricted hours (weekday, no maintenance)
+
+---
+
+**AUTONOMOUS TRADING EXECUTION AUTHORITY:**
+
+- **Market Orders:** Comet AI can place BUY/SELL market orders autonomously when criteria met
+- **Bracket Setup:** Comet AI will set up brackets immediately (SL + 3 TP levels)
+- **Alert Lines:** Comet AI will draw horizontal alert lines on M5/M15/M30 charts
+- **Real-Time Notification:** Comet AI will notify user instantly with full trade details:
+  ```
+  🔔 TRADE EXECUTED: +8 contracts MGCG26 @ $4,403
+  Confluence: 92% (6.4/7)
+  Risk: $96 | Target: $288-$384
+  SL: $4,383 | TP1: $4,413 | TP2: $4,433 | TP3: $4,463
+  ```
+
+---
+
+**RESPONSIBILITY CLAUSE:**
+
+User assumes **full responsibility** for all autonomous trades placed when protocol criteria are met. 
+
+Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in this Wiki. **Any deviations from protocol will NOT occur without explicit user instruction.**
+
+---
+
+**TRADING HALT CONDITIONS - Comet AI WILL STOP autonomous trading if:**
+
+- ❌ Daily profit reaches $1,500 (50% of target) → STOP TRADING
+- ❌ Account equity drops below $49,001.40 → STOP TRADING
+- ❌ System is in maintenance mode (yellow/red alerts visible) → STOP TRADING
+- ❌ Major economic news is within next 2 hours → SKIP TRADE
+- ❌ Market is in weekend hours (Saturday-Sunday) → STOP TRADING
+- ❌ Confluence score is <6/7 (<85%) → SKIP TRADE
+- ❌ Risk/Reward ratio is <1:2.5 → SKIP TRADE
+- ❌ Any single pre-execution check fails → SKIP TRADE
+
+---
+
+**MONITORING & DETECTION PROTOCOL:**
+
+- Monitor M5/M15/M30 charts continuously (2-3 minute check intervals)
+- Detect when confluence factors begin aligning toward ≥85%
+- Calculate 7-point confluence score when setup potential detected
+- Verify all 5 due diligence items before execution
+- Execute ONLY when ALL conditions met
+
+---
+
+**DUE DILIGENCE VERIFICATION (Before Every Trade):**
+
+1. ✓ **Confluence Score Calculation** (all 7 factors verified against Wiki)
+2. ✓ **Entry Price at Proper Confluence Level** (Market Order at confirmed level per Phase 7)
+3. ✓ **Stop Loss Placement** (15-25 pips per Section 7)
+4. ✓ **Position Size Calculation** (Dynamic formula: $100 ÷ (SL pips × $0.10) + confluence adjustment)
+5. ✓ **Market Hours Verification** (No weekend/maintenance trading)
+
+---
+
 ## **SECTION 1: CORE WORKFLOW (7 PHASES)**
 
 ### **Phase 1: Multi-Timeframe Analysis**
