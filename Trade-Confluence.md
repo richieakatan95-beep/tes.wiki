@@ -16,7 +16,7 @@
 "I'll take the full responsibility. As long as we/you follow the protocol you can do everything autonomously."
 
 **Authorization Date:** January 3-4, 2026  
-**Authorized Parties:** Richie (User) + Comet AI Assistant  
+**Authorized Parties:** Clint (User) + Comet AI Assistant  
 **Authorization Basis:** ENHANCED TRADING PROTOCOL v2.0
 
 ---
@@ -26,8 +26,8 @@
 ✅ **ENABLED:** Confluence Score ≥6/7 (≥85%)  
 ✅ **ENABLED:** All 8-point pre-trade checklist passes  
 ✅ **ENABLED:** Entry is at proper confluence level  
-✅ **ENABLED:** Stop Loss placement is valid (15-25 pips)  
-✅ **ENABLED:** Position Size calculated correctly ($100 max risk)  
+✅ **ENABLED:** Stop Loss placement is valid (1.5-2.5 points)  
+✅ **ENABLED:** Position Size calculated correctly ($300 max risk)  
 ✅ **ENABLED:** Market is NOT in restricted hours (weekday, no maintenance)
 
 ---
@@ -82,8 +82,8 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 
 1. ✓ **Confluence Score Calculation** (all 7 factors verified against Wiki)
 2. ✓ **Entry Price at Proper Confluence Level** (Market Order at confirmed level per Phase 7)
-3. ✓ **Stop Loss Placement** (15-25 pips per Section 7)
-4. ✓ **Position Size Calculation** (Dynamic formula: $100 ÷ (SL pips × $0.10) + confluence adjustment)
+3. ✓ **Stop Loss Placement** (1.5-2.5 points per Section 7)
+4. ✓ **Position Size Calculation** (Dynamic formula: $300 ÷ (SL points × $10.00) + confluence adjustment)
 5. ✓ **Market Hours Verification** (No weekend/maintenance trading)
 
 ---
@@ -130,12 +130,12 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 - **Minimum Ratio:** 1:2.5 (ALWAYS required)
 - **Target Ratio:** 1:3 to 1:5 (excellent)
 - **Calculation:** Profit Target ÷ Stop Loss Distance
-- **Example:** 20-pip SL, 60-100 pip target = 1:3 to 1:5 ✅
+- **Example:** 2.0-point SL, 6.0-10.0 point target = 1:3 to 1:5 ✅
 
 ### **Phase 6: Dynamic Position Sizing** ⭐ **NEW**
-- **Fixed Risk:** $100 per trade (maximum)
+- **Fixed Risk:** $300 per trade (maximum)
 - **Variable Contracts:** Determined by stop loss distance
-- **Formula:** Contracts = $100 ÷ (SL pips × $0.10)
+- **Formula:** Contracts = $300 ÷ (SL points × $10.00)
 - **See Position Sizing Matrix Below**
 
 ### **Phase 7: Trade Execution**
@@ -151,21 +151,21 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 ### **ENHANCEMENT 1: MULTI-LEVEL TAKE PROFIT**
 ```
 Level 1 (30%): Close 30% of position at TP1
-               ├─ Target: +20-30 pips from entry
+               ├─ Target: +2.0-3.0 points from entry
                └─ Probability: Immediate profit confirmation
 
 Level 2 (40%): Close 40% of position at TP2
-               ├─ Target: +40-60 pips from entry
+               ├─ Target: +4.0-6.0 points from entry
                └─ Probability: Trend confirmation
 
-Level 3 (30%): Trail with trailing stop from +15 pips
-               ├─ Target: +80-100+ pips from entry
+Level 3 (30%): Trail with trailing stop from +1.5 points
+               ├─ Target: +8.0-10.0+ points from entry
                └─ Probability: Capture maximum trend move
 ```
 
 ### **ENHANCEMENT 2: TRAILING STOP ACTIVATION**
-- **Activation:** After +15 pips profit (move stop to breakeven)
-- **Trail Distance:** 10 pips from current price
+- **Activation:** After +1.5 points profit (move stop to breakeven)
+- **Trail Distance:** 1.0 point from current price
 - **Adjustment:** Automatic as price moves favorably
 - **Purpose:** Protect Level 3 portion while capturing upside
 
@@ -176,9 +176,9 @@ Level 3 (30%): Trail with trailing stop from +15 pips
 ☑ M30 setup pattern (0-1)         - Is macro setup established?
 ☑ Fundamentals aligned (0-1)      - Do fundamentals support direction?
 ☑ Confluence score ≥85% (6/7)    - Total alignment score?
-☑ Risk/Reward ≥1:2.5 (0-1)       - Is profit worth the risk?
-☑ Stop Loss 15-25 pips set (0-1) - Is SL appropriate for volatility?
-☑ Take Profit 3-levels (0-1)     - Are TP levels calculated?
+☑ Risk/Reward ≥1:2.5 (0-1)           - Is profit worth the risk?
+☑ Stop Loss 1.5-2.5 points set (0-1) - Is SL appropriate for volatility?
+☑ Take Profit 3-levels (0-1)         - Are TP levels calculated?
 ```
 
 ***
@@ -199,30 +199,40 @@ Level 3 (30%): Trail with trailing stop from +15 pips
 
 ## **SECTION 4: POSITION SIZING (DYNAMIC)** ⭐ **NEW SYSTEM**
 
+### **Futures Points & Ticks (MGCG26 - Micro Gold, 10 oz)**
+
+| Component | MGCG26 Value | Value per Contract |
+|-----------|--------------|---------------------|
+| **Tick Size** | 0.10 | $1.00 |
+| **Point Size** | 1.00 (10 ticks) | $10.00 |
+| **P&L Calc** | Points × Point Value × Contracts | Or: Ticks × Tick Value × Contracts |
+
+**Example:** 18.8 points × $10 × 7 contracts = **$1,316 profit**
+
 ### **Your Risk Parameters:**
-- **Maximum Risk per Trade:** $100
+- **Maximum Risk per Trade:** $300
 - **Capital at Risk:** $2,000 (your rule)
 - **Buying Power:** $51,001 (bonus, use carefully)
-- **Minimum Contract Value:** 1 contract = $0.10 per pip
+- **Contract Value:** 1 contract = $10.00 per point ($1.00 per tick)
 
 ### **Dynamic Sizing Formula:**
 ```
-Contracts = $100 ÷ (Stop Loss Pips × $0.10)
+Contracts = $300 ÷ (Stop Loss Points × $10.00)
 ```
 
 ### **Position Sizing by Stop Loss Distance:**
 
 | **Stop Loss** | **Contracts** | **Risk** | **Setup Type** | **When to Use** |
 |---|---|---|---|---|
-| **5 pips** | 20 | $100 | Super tight | Very clean breakout |
-| **6 pips** | 16-17 | $96-102 | Tight | Clear entry point |
-| **8 pips** | 12 | $96 | Tight | Good momentum setup |
-| **10 pips** | 10 | $100 | Normal | Standard momentum |
-| **12 pips** | 8 | $96 | Normal | Good trend setup |
-| **15 pips** | 6-7 | $90-105 | Moderate | Medium volatility |
-| **20 pips** | 5 | $100 | Moderate | Established trend |
-| **25 pips** | 4 | $100 | Wide | Low confidence |
-| **30 pips** | 3 | $90 | Wide | Very wide stop |
+| **0.5 points** | 20 | $300 | Super tight | Very clean breakout |
+| **0.6 points** | 16-17 | $96-102 | Tight | Clear entry point |
+| **0.8 points** | 12 | $96 | Tight | Good momentum setup |
+| **1.0 point** | 10 | $300 | Normal | Standard momentum |
+| **1.2 points** | 8 | $96 | Normal | Good trend setup |
+| **1.5 points** | 6-7 | $90-105 | Moderate | Medium volatility |
+| **2.0 points** | 5 | $300 | Moderate | Established trend |
+| **2.5 points** | 4 | $300 | Wide | Low confidence |
+| **3.0 points** | 3 | $90 | Wide | Very wide stop |
 
 ### **Confluence Adjustment Multiplier:**
 ```
@@ -231,9 +241,9 @@ Contracts = $100 ÷ (Stop Loss Pips × $0.10)
 75-84% Confluence: Multiply by 0.75 (reduce by 2-3 contracts)
 <75% Confluence: SKIP TRADE (don't trade)
 
-Example: 20-pip SL at 85% confluence
+Example: 2.0-point SL at 85% confluence
 ├─ Base: 5 contracts × 0.85 = 4.25 → Use 4 contracts
-├─ Risk: 4 × $0.10 × 20 = $80 ✅
+├─ Risk: 4 × $10.00 × 2.0 = $80 ✅
 └─ Confidence is lower, so reduce size
 ```
 
@@ -250,7 +260,7 @@ Example: 20-pip SL at 85% confluence
 
 2. IDENTIFY POTENTIAL ENTRY ZONE
    ├─ Find: Key support or resistance level
-   ├─ Measure: Distance to natural stop loss level (in pips)
+   ├─ Measure: Distance to natural stop loss level (in points)
    └─ Check: Is confluence building? (M5 + M15 + M30 alignment?)
 
 3. MEASURE CONFLUENCE FACTORS (7 points)
@@ -271,10 +281,10 @@ Example: 20-pip SL at 85% confluence
    └─ Document your score in trading journal
 
 5. CALCULATE POSITION SIZE
-   ├─ Measure exact stop loss in pips
-   ├─ Use Dynamic Sizing Formula: $100 ÷ (SL pips × $0.10)
+   ├─ Measure exact stop loss in points
+   ├─ Use Dynamic Sizing Formula: $300 ÷ (SL points × $10.00)
    ├─ Apply Confluence Adjustment (if <95%)
-   └─ Verify risk ≈ $100 (within $80-120 acceptable range)
+   └─ Verify risk ≈ $300 (within $80-120 acceptable range)
 
 6. EXECUTE ENTRY
    ├─ Place BUY or SELL market order for calculated contracts
@@ -283,9 +293,9 @@ Example: 20-pip SL at 85% confluence
 
 7. SET UP BRACKETS IMMEDIATELY
    ├─ Stop Loss: At your measured level (automatic)
-   ├─ Profit Target 1: TP pips × 0.3 (close 30%)
-   ├─ Profit Target 2: TP pips × 0.6 (close 40%)
-   ├─ Profit Target 3: Trail from +15 pips (close 30%)
+   ├─ Profit Target 1: TP points × 0.3 (close 30%)
+   ├─ Profit Target 2: TP points × 0.6 (close 40%)
+   ├─ Profit Target 3: Trail from +15 points (close 30%)
    └─ Draw horizontal lines on M5, M15, M30 charts
 
 8. MONITOR POSITION
@@ -298,7 +308,7 @@ Example: 20-pip SL at 85% confluence
 9. MANAGE PROFITS
    ├─ Close 30% at TP1 (lock in quick win)
    ├─ Close 40% at TP2 (scale out of position)
-   ├─ Trail final 30% with 10-pip stop (maximize profit)
+   ├─ Trail final 30% with 1.0-point stop (maximize profit)
    └─ Document exit prices and P&L
 
 10. STOP TRADING AT 50% DAILY TARGET
@@ -339,22 +349,24 @@ PRE-EXECUTION CHECKLIST:
 ## **SECTION 7: EXECUTION PARAMETERS**
 
 ```
-Position Size:        Dynamic ($100 max risk per trade)
-Stop Loss:            15-25 pips (set immediately)
+Position Size:        Dynamic ($300 max risk per trade)
+Stop Loss:            1.5-2.5 points (set immediately)
 Take Profit 1:        TP distance × 0.3 (close 30%)
 Take Profit 2:        TP distance × 0.6 (close 40%)
 Take Profit 3:        TP distance × 1.0+ (trail for max)
 Entry Timeframe:      Market order at confirmed level
-Account Risk:         Max $100 per trade (2% max weekly)
+Account Risk:         Max $300 per trade
 Daily Profit Cap:     $1,500 (50% of $3,000 goal)
 Weekly Profit Cap:    $3,000 (full goal)
 Account Preservation: $2,000 minimum capital buffer
+
+Point Value (MGCG26): $10.00 per point, $1.00 per tick (0.10)
 
 CRITICAL RULES:
 - NEVER override confluence score <85%
 - NEVER trade without defined stop loss
 - NEVER trade without calculated position size
-- NEVER exceed $100 risk per trade
+- NEVER exceed $300 risk per trade
 - NEVER trade beyond 50% daily profit target
 ```
 
@@ -546,34 +558,34 @@ Is there a clean, recognizable price pattern at your entry **and** do OB/FVG Sma
 
 | **Score** | **Risk/Reward Characteristics** | **Examples** |
 |-----------|---|---|
-| **1.0** | ✅ Exceptional R/R ratio, 1:5 or better, highly favorable | 20-pip SL, 100+ pip target = 1:5 ratio |
-| **0.9** | ✅ Very good R/R ratio, 1:4 to 1:5, excellent profit potential | 20-pip SL, 80-100 pip target = 1:4 to 1:5 |
-| **0.8** | ✅ Good R/R ratio, 1:3 to 1:4, acceptable reward | 20-pip SL, 60-80 pip target = 1:3 to 1:4 |
-| **0.7** | ✅ Acceptable R/R ratio, 1:2.5 to 1:3, meets minimum | 20-pip SL, 50-60 pip target = 1:2.5 to 1:3 |
-| **0.5** | ⚠️ Marginal R/R ratio, close to 1:2.5, risky but possible | 20-pip SL, 45-50 pip target = 1:2.25 to 1:2.5 |
-| **0.3** | ❌ Poor R/R ratio, below 1:2.5, should skip | 20-pip SL, 35-40 pip target = 1:1.75 to 1:2 |
-| **0.0** | ❌ Terrible R/R ratio, reward smaller than risk (1:1 or worse) | 20-pip SL, 15-20 pip target = 1:1 or worse |
+| **1.0** | ✅ Exceptional R/R ratio, 1:5 or better, highly favorable | 2.0-point SL, 10.0+ point target = 1:5 ratio |
+| **0.9** | ✅ Very good R/R ratio, 1:4 to 1:5, excellent profit potential | 2.0-point SL, 8.0-10.0 point target = 1:4 to 1:5 |
+| **0.8** | ✅ Good R/R ratio, 1:3 to 1:4, acceptable reward | 2.0-point SL, 6.0-8.0 point target = 1:3 to 1:4 |
+| **0.7** | ✅ Acceptable R/R ratio, 1:2.5 to 1:3, meets minimum | 2.0-point SL, 5.0-6.0 point target = 1:2.5 to 1:3 |
+| **0.5** | ⚠️ Marginal R/R ratio, close to 1:2.5, risky but possible | 2.0-point SL, 4.5-5.0 point target = 1:2.25 to 1:2.5 |
+| **0.3** | ❌ Poor R/R ratio, below 1:2.5, should skip | 2.0-point SL, 3.5-4.0 point target = 1:1.75 to 1:2 |
+| **0.0** | ❌ Terrible R/R ratio, reward smaller than risk (1:1 or worse) | 2.0-point SL, 1.5-2.0 point target = 1:1 or worse |
 
 **How to Score:**
-- **Measure Stop Loss distance** (in pips)
-- **Identify Profit Target** (in pips)
-- **Calculate R/R Ratio:** Target Pips ÷ SL Pips
+- **Measure Stop Loss distance** (in points)
+- **Identify Profit Target** (in points)
+- **Calculate R/R Ratio:** Target Points ÷ SL Points
 - Compare to minimum requirement (1:2.5)
 - Score based on how good the ratio is
 
 **Formula:**
-Risk/Reward Ratio = Profit Target Pips ÷ Stop Loss Pips
+Risk/Reward Ratio = Profit Target Points ÷ Stop Loss Points
 
-Example: SL = 20 pips below entry Target = 80 pips above entry R/R = 80 ÷ 20 = 1:4 ✅ (Score 0.9)
+Example: SL = 2.0 points below entry, Target = 8.0 points above entry, R/R = 8.0 ÷ 2.0 = 1:4 ✅ (Score 0.9)
 
 **Examples:**
-✅ Score 1.0: 20-pip SL, 150-pip target = 1:7.5 ratio. Exceptional!
+✅ Score 1.0: 2.0-point SL, 15.0-point target = 1:7.5 ratio. Exceptional!
 
-✅ Score 0.8: 20-pip SL, 60-pip target = 1:3 ratio. Very good.
+✅ Score 0.8: 2.0-point SL, 6.0-point target = 1:3 ratio. Very good.
 
-⚠️ Score 0.5: 20-pip SL, 40-pip target = 1:2 ratio. Below minimum 1:2.5
+⚠️ Score 0.5: 2.0-point SL, 4.0-point target = 1:2 ratio. Below minimum 1:2.5
 
-❌ Score 0.0: 20-pip SL, 15-pip target = 1:0.75 ratio. SKIP THIS!
+❌ Score 0.0: 2.0-point SL, 1.5-point target = 1:0.75 ratio. SKIP THIS!
 
 ### **FACTOR 7: MARKET ALIGNMENT (0-1 points)**
 
