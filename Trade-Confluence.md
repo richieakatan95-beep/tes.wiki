@@ -26,7 +26,7 @@
 ✅ **ENABLED:** Confluence Score ≥6/7 (≥85%)  
 ✅ **ENABLED:** All 8-point pre-trade checklist passes  
 ✅ **ENABLED:** Entry is at proper confluence level  
-✅ **ENABLED:** Stop Loss placement is valid (1.5-2.5 points)  
+✅ **ENABLED:** Stop Loss placement is valid (1.0–2.0 points standard; 0.8–2.5 only for ≥93% confluence) per Section 7  
 ✅ **ENABLED:** Position Size calculated correctly ($300 max risk)  
 ✅ **ENABLED:** Market is NOT in restricted hours (weekday, no maintenance)
 
@@ -89,7 +89,7 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 
 1. ✓ **Confluence Score Calculation** (all 7 factors verified against Wiki)
 2. ✓ **Entry Price at Proper Confluence Level** (Market Order at confirmed level per Phase 7)
-3. ✓ **Stop Loss Placement** (1.5-2.5 points per Section 7)
+3. ✓ **Stop Loss Placement** (1.0–2.0 points standard; 0.8–2.5 only for ≥93% confluence per Section 7)
 4. ✓ **Position Size Calculation** (Dynamic formula: $300 ÷ (SL points × $10.00) + confluence adjustment)
 5. ✓ **Market Hours Verification** (No weekend/maintenance trading)
 
@@ -123,7 +123,7 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
   - Give more weight to OB/FVG zones that:
     - Coincide with key support/resistance or previous swing highs/lows  
     - Align with the dominant trend and fundamentals  
-- Confluence Score Impact: ±0.3 points (when OB/FVG are clean and aligned)
+- **SMC is fully reflected in Factor 5 scoring, not added separately.**
 
 ### **Phase 4: Confluence Scoring** ⭐ **NEW & CENTRAL**
 - **Calculation:** Confluence % = `(Total Score / 7) × 100` (maintain 1 decimal place).
@@ -447,34 +447,6 @@ CRITICAL RULES:
 
 ❌ Score 0.0: You see lower highs and lower lows. Clear downtrend. Wrong direction for intended trade.
 
-
-### **FACTOR 2: M15 TREND (0-1 points)**
-
-**What to Assess:** Is the 15-minute timeframe showing a clear, established trend in your intended direction?
-
-| **Score** | **M15 Trend Characteristics** | **Examples** |
-|-----------|---|---|
-| **1.0** | ✅ Clear uptrend, higher highs/lows established for 10+ candles, strong structure | Price consistently making new highs, support levels holding, clear direction |
-| **0.9** | ✅ Strong uptrend with minor pullbacks, overall bias clearly up | Two pullbacks but each held at higher low, momentum maintained |
-| **0.8** | ✅ Uptrend established but with indecision, pullbacks present | Uptrend clear but some rejection candles, direction obvious |
-| **0.7** | ⚠️ Trend forming but not yet confirmed, mixed signals present | Starting higher highs but not fully established yet |
-| **0.5** | ⚠️ Neutral/sideways, no clear trend direction, conflicting structure | Trading in range, no consistent higher highs or lows |
-| **0.3** | ❌ Downtrend forming, lower highs/lows visible | Trend reversing, structure breaking down |
-| **0.0** | ❌ Strong downtrend established, clearly trending opposite direction | Consistent lower highs/lows, bearish structure confirmed |
-
-**How to Score:**
-- Look at the **last 10-15 M15 candles**
-- Identify the **higher highs and higher lows** (or lower in bearish case)
-- Is there a **clear support/resistance structure**?
-- Are **pullbacks holding** at key levels?
-- Assign score 0.0-1.0 based on trend clarity
-
-**Examples:**
-✅ Score 1.0: You see 12 candles making higher highs, each pullback holds at a higher low. Trend is crystal clear.
-
-⚠️ Score 0.7: Price is making some higher highs but with big pullbacks. Direction is there but not strongly confirmed.
-
-❌ Score 0.0: You see lower highs and lower lows. Clear downtrend. Wrong direction for intended trade.
 
 
 ### **FACTOR 3: M30 SETUP (0-1 points)**
