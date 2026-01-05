@@ -57,11 +57,13 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 
 **TRADING HALT CONDITIONS - Comet AI WILL STOP autonomous trading if:**
 
-- ❌ Daily profit reaches $1,500 (50% of target) → STOP TRADING
-- ❌ Account equity drops below $49,001.40 → STOP TRADING
-- ❌ System is in maintenance mode (yellow/red alerts visible) → STOP TRADING
-- ❌ Major economic news is within next 2 hours → SKIP TRADE
-- ❌ Market is in weekend hours (Saturday-Sunday) → STOP TRADING
+- ❌ **Daily Profit Cap:** Realized P&L ≥ $1,500. (Unrealized does not count). Do not open new trades.
+- ❌ **Account Equity:** Drops below $49,001.40 → STOP TRADING
+- ❌ **Maintenance Mode:** TopStep/CQG status yellow/red, order entry degraded, or price freeze >30s.
+- ❌ **Economic News:** 
+  - **RED Tier:** Within 2 hours (NFP, FOMC, CPI, PCE, Fed Chair) → Score Fund. max 0.5.
+  - **YELLOW Tier:** Within 1 hour (requires 50% size, R/R ≥1:3).
+- ❌ **Weekend/Hours:** Friday 30 mins before close - Sunday 30 mins after open.
 - ❌ Confluence score is <6/7 (<85%) → SKIP TRADE
 - ❌ Risk/Reward ratio is <1:2.5 → SKIP TRADE
 - ❌ Any single pre-execution check fails → SKIP TRADE
@@ -69,6 +71,11 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 ---
 
 **MONITORING & DETECTION PROTOCOL:**
+
+### Execution Timing at 85%+
+- **Stability Rule:** Confluence must be **≥6.0/7 (85%) for at least 2 consecutive checks** within a 5‑minute window.
+- **Drop Rule:** If confluence drops below 5.8/7 (≈83%), reset and **re‑evaluate from zero**.
+- **Rate-of-Change:** If any factor moves ≥0.4, pause and re-score all.
 
 - Monitor M5/M15/M30 charts continuously (2-3 minute check intervals)
 - Detect when confluence factors begin aligning toward ≥85%
@@ -119,6 +126,12 @@ Comet AI will follow the ENHANCED TRADING PROTOCOL v2.0 exactly as documented in
 - Confluence Score Impact: ±0.3 points (when OB/FVG are clean and aligned)
 
 ### **Phase 4: Confluence Scoring** ⭐ **NEW & CENTRAL**
+- **Calculation:** Confluence % = `(Total Score / 7) × 100` (maintain 1 decimal place).
+- **Decision Gate:** Use raw value (e.g., 91.4% counts as 91.4%).
+  - Tier 1: ≥95.0%
+  - Tier 2: 85.0–94.9%
+  - Tier 3: 75.0–84.9%
+  - Tier 4: <75.0%
 - **Calculate 7-Point Confluence Score** (see detailed documentation below)
 - **Decision Gate:** ≥85% confidence required to trade (≥6/7 points)
 - **Tier 1 (≥95%):** Trade maximum size (10-20 contracts depending on SL)
@@ -177,7 +190,7 @@ Level 3 (30%): Trail with trailing stop from +1.5 points
 ☑ Fundamentals aligned (0-1)      - Do fundamentals support direction?
 ☑ Confluence score ≥85% (6/7)    - Total alignment score?
 ☑ Risk/Reward ≥1:2.5 (0-1)           - Is profit worth the risk?
-☑ Stop Loss 1.5-2.5 points set (0-1) - Is SL appropriate for volatility?
+☑ Stop Loss 1.0-2.0 points set         - (0.8-2.5 allowed only for special cases w/ ≥93% confluence)
 ☑ Take Profit 3-levels (0-1)         - Are TP levels calculated?
 ```
 
@@ -224,7 +237,7 @@ Contracts = $300 ÷ (Stop Loss Points × $10.00)
 
 | **Stop Loss** | **Contracts** | **Risk** | **Setup Type** | **When to Use** |
 |---|---|---|---|---|
-| **0.5 points** | 20 | $300 | Super tight | Very clean breakout |
+| **0.5 points** | 20 | $300 | Super tight | (Not used in current combine) |
 | **0.6 points** | 16-17 | $96-102 | Tight | Clear entry point |
 | **0.8 points** | 12 | $96 | Tight | Good momentum setup |
 | **1.0 point** | 10 | $300 | Normal | Standard momentum |
@@ -232,7 +245,7 @@ Contracts = $300 ÷ (Stop Loss Points × $10.00)
 | **1.5 points** | 6-7 | $90-105 | Moderate | Medium volatility |
 | **2.0 points** | 5 | $300 | Moderate | Established trend |
 | **2.5 points** | 4 | $300 | Wide | Low confidence |
-| **3.0 points** | 3 | $90 | Wide | Very wide stop |
+| **3.0 points** | 3 | $90 | Wide | (Not used in current combine) |
 
 ### **Confluence Adjustment Multiplier:**
 ```
@@ -312,9 +325,10 @@ Example: 2.0-point SL at 85% confluence
    └─ Document exit prices and P&L
 
 10. STOP TRADING AT 50% DAILY TARGET
-    ├─ If daily profit reaches $1,500 (50% of $3,000)
-    ├─ STOP TRADING for rest of day
-    ├─ Wait for next trading day
+    ├─ If **realized** daily profit reaches $1,500 (50% of $3,000)
+    ├─ STOP TRADING for rest of day (do not open new trades)
+    ├─ Manage existing trades to completion; do not flatten early
+    ├─ Unrealized P&L does not count toward cap
     └─ Compounds capital for next day's trades
 ```
 
@@ -350,7 +364,7 @@ PRE-EXECUTION CHECKLIST:
 
 ```
 Position Size:        Dynamic ($300 max risk per trade)
-Stop Loss:            1.5-2.5 points (set immediately)
+Stop Loss:            1.0–2.0 points (standard); extreme cases 0.8–2.5 points
 Take Profit 1:        TP distance × 0.3 (close 30%)
 Take Profit 2:        TP distance × 0.6 (close 40%)
 Take Profit 3:        TP distance × 1.0+ (trail for max)
@@ -509,6 +523,14 @@ CRITICAL RULES:
 | **0.0** | ❌ Strong fundamental headwind, major news contradicts direction | Fed hawkish, dollar strong = Gold bearish (if you want to buy) |
 
 **How to Score:**
+### **Economic News Tiers & Rules:**
+
+| Tier | Events | Action |
+|---|---|---|
+| **RED** | NFP, FOMC, CPI, PCE, Fed Chair | **NO TRADE** 30 mins before/after. Score 0.0 if <2 hrs. |
+| **YELLOW** | GDP, Retail, Jobless Claims, ISM, PMI | **50% Size**, Confluence ≥6.2, R/R ≥1:3. |
+| **GREEN** | Minor reports | Monitor, no restriction. |
+
 - Check **Fed policy** (hawkish = bearish gold, dovish = bullish gold)
 - Check **dollar strength** (strong dollar = weak gold, weak dollar = strong gold)
 - Check **gold central bank demand** (bullish gold)
@@ -550,6 +572,20 @@ Is there a clean, recognizable price pattern at your entry **and** do OB/FVG Sma
   - Price is reacting from a favorable OB and/or  
   - Filling an FVG in your trade direction.  
 - Score higher when **pattern + OB/FVG + trend** are all aligned; score low/zero when OB/FVG contradict the trade.
+
+### **Detailed SMC Definition & Priority**
+
+- **Timeframe priority:**  
+  - **Order Blocks:** Primary on M30, secondary on M15; M5 only for fine‑tuning inside higher‑TF OB.  
+  - **Fair Value Gaps:** Primary on M15 and M5 only.
+
+- **Clean vs Noisy OB/FVG:**  
+  - **Clean (0.9–1.0):** Impulsive move breaks clear swing; FVG 3+ candles with visible body gap; zone respected on first retest.  
+  - **Noisy (max 0.7):** Multiple overlaps, deep wicks, choppy range, or FVG partially filled multiple times.
+
+- **Conflict Rule:**  
+  - If OB/FVG and horizontal S/R conflict, **trust higher timeframe**: M30 > M15 > M5.  
+  - If M30 OB directly opposes trade, Factor 5 max = 0.5. Trade proceeds **only if** total ≥6.2/7 and R/R ≥1:3.
 
 
 ### **FACTOR 6: RISK/REWARD (0-1 points)**
@@ -601,14 +637,15 @@ Example: SL = 2.0 points below entry, Target = 8.0 points above entry, R/R = 8.0
 | **0.3** | ❌ Poor alignment, 3 out of 6 factors aligned | Majority of factors disagree with trade direction |
 | **0.0** | ❌ Contradictory alignment, most factors oppose your trade | Almost all factors point opposite direction |
 
-**How to Score:**
-- Review your **6 factor scores** from above
-- Count how many are **≥0.7 (good/strong signals)**
-- Count how many are **<0.5 (weak/contradictory signals)**
-- If 5+ factors are strong: Score 0.8-1.0
-- If 4 factors are strong: Score 0.7
-- If 3 or fewer are strong: Score 0.3-0.5
-- If most are opposing: Score 0.0
+**How to Score (Consistency Check):**
+- **Computation:** Count factors 1–6 that are **≥0.7 (strong)**.
+  - **6 strong:** Score **1.0**
+  - **5 strong:** Score **0.8**
+  - **4 strong:** Score **0.6**
+  - **3 strong:** Score **0.4**
+  - **≤2 strong:** Score **0.0–0.3**
+
+- **Hard Gate:** If **ANY** of Factors 1–3 or Factor 6 is **≤0.3** → **Automatic SKIP** (even if total score ≥6/7).
 
 **Example Calculation & Scenarios:**
 ```text
